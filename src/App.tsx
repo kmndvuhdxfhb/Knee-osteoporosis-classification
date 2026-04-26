@@ -14,8 +14,8 @@ import {
   Heart, 
   Scan 
 } from 'lucide-react';
-import RecentScans from '../RecentScans';
-import History from '../History';
+import RecentScans from './components/RecentScans';
+import History from './components/History';
 
 type AppView = 
   | 'welcome' 
