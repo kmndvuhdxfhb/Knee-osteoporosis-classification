@@ -1,6 +1,7 @@
 import React from "react";
 import BackButton from "./BackButton";
 
+
 interface Scan {
   id: string;
   patientName: string;
